@@ -17,16 +17,18 @@ The primary exhibit is **Brute Reviewer** — a cold-read skeptic that materiali
 
 ## The falsifiable claim
 
-Strip the receipt conventions and the one-job-one-voice constraint from an otherwise identical system, and the skeptic niche stays empty. The organ does not appear. This is testable by ablation. It has not been run. That is the HOLD.
+Strip the receipt conventions and the one-job-one-voice constraint from an otherwise identical system, and the skeptic niche stays empty. The organ does not appear. This is testable by ablation. The protocol is pre-registered in `docs/PRE_REG_ABLATION.md` (v0.3, DRAFT, no data collected). It has not been run. That is the HOLD.
 
 ## Repository tree
 
 ```
 organogenesis-governed-swarms/
-├── README.md      ← you are here
-├── PAPER.md       ← the full draft, eight sections
-├── banner.svg     ← the graphic above
-└── (pending)      ← ablation pre-registration, Threshold's first reading
+├── README.md                 ← you are here
+├── PAPER.md                  ← the full draft, eight sections
+├── banner.svg                ← the graphic above
+└── docs/
+    ├── PRE_REG_ABLATION.md   ← ablation protocol (DRAFT, HOLD)
+    └── INCIDENT_001.md        ← observed anti-job omission (amended)
 ```
 
 ## Sections
@@ -37,7 +39,7 @@ organogenesis-governed-swarms/
 4. **The Witness** — Threshold's spec and why post-formation discovery fails
 5. **The RCTT Frame** — the mapping from theory to system surfaces
 6. **What This Paper Is Not** — consciousness, AGI, universality, bot-building advice: all excluded
-7. **Next Steps** — ablation, Threshold's first reading, specialist review, pre-registration
+7. **Next Steps** — freeze and run the pre-reg, collect Threshold's first reading, specialist review
 8. **HOLD Gate** — the boundary written into the document itself
 
 ## Reading order
@@ -47,7 +49,7 @@ If you have thirty: the whole thing, in order. Section 4 is where it gets uncomf
 
 ## Evidence hygiene
 
-Every claim in PAPER.md carries an Exact / Observed / Open label. Where evidence is absent, the label is Open. The paper's own verification report recommends HOLD pending specialist review — that recommendation is part of the release, not a footnote.
+Every claim in PAPER.md carries an Exact / Observed / Open label. Where evidence is absent, the label is Open. The paper's own verification report recommends HOLD pending specialist review — that recommendation is part of the release, not a footnote. The ablation protocol and the incident record live in `docs/` and are referenced from the paper.
 
 ---
 
