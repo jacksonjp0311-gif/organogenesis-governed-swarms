@@ -1,2 +1,54 @@
-# organogenesis-governed-swarms
-Whitepaper: Organogenesis in Governed Agent Swarms — how specialized functions emerge in governed multi-agent systems without being specified in advance. Brute Reviewer as primary exhibit, Threshold as witness instrument, RCTT as frame. HOLD: Observed pattern from one system, not proven law.
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Organogenesis in Governed Agent Swarms"/>
+</p>
+
+# Organogenesis in Governed Agent Swarms
+
+**Status: DRAFT — HOLD pending specialist review**  
+**Evidence label: Observed (one system). Not a proven law.**
+
+---
+
+## What this is
+
+A whitepaper on a pattern most multi-agent labs either miss or dismiss: specialized functional roles appearing inside a governed system without anyone specifying them. We call it *organogenesis*.
+
+The primary exhibit is **Brute Reviewer** — a cold-read skeptic that materialized in a local-first Grok Bot fleet that had never been told to build one. The proposed instrument is **Threshold**, a coherence witness designed to catch the next organ at formation instead of discovering it after. The frame is **RCTT** — Resonance Coherence Transition Theory — which supplies the dynamics: coherence accumulates across coupled surfaces until a threshold crossing births a new stable state.
+
+## The falsifiable claim
+
+Strip the receipt conventions and the one-job-one-voice constraint from an otherwise identical system, and the skeptic niche stays empty. The organ does not appear. This is testable by ablation. It has not been run. That is the HOLD.
+
+## Repository tree
+
+```
+organogenesis-governed-swarms/
+├── README.md      ← you are here
+├── PAPER.md       ← the full draft, eight sections
+├── banner.svg     ← the graphic above
+└── (pending)      ← ablation pre-registration, Threshold's first reading
+```
+
+## Sections
+
+1. **The Problem** — why "the designer did it" and "it's noise" are both unfalsifiable, and what the third option costs
+2. **Definitions** — niche, organ, organogenesis, witness, substrate, emergence
+3. **The Primary Exhibit** — Brute Reviewer's conditions, appearance, and the ablation claim
+4. **The Witness** — Threshold's spec and why post-formation discovery fails
+5. **The RCTT Frame** — the mapping from theory to system surfaces
+6. **What This Paper Is Not** — consciousness, AGI, universality, bot-building advice: all excluded
+7. **Next Steps** — ablation, Threshold's first reading, specialist review, pre-registration
+8. **HOLD Gate** — the boundary written into the document itself
+
+## Reading order
+
+If you have five minutes: Abstract in PAPER.md, section 3.3, section 8.  
+If you have thirty: the whole thing, in order. Section 4 is where it gets uncomfortable.
+
+## Evidence hygiene
+
+Every claim in PAPER.md carries an Exact / Observed / Open label. Where evidence is absent, the label is Open. The paper's own verification report recommends HOLD pending specialist review — that recommendation is part of the release, not a footnote.
+
+---
+
+*Drafted 2026-12-05. Canonical home for this work.*
