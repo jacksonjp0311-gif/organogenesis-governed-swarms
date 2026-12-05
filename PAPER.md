@@ -47,7 +47,7 @@ Brute Reviewer materialized as a named tool with: cold-read protocol, fresh-clon
 
 **Claim:** If the receipt conventions and the one-job-one-voice constraint are stripped from an otherwise identical system, the skeptic niche remains empty. The organ does not appear.
 
-This is testable by ablation. It has not yet been run. That is the HOLD.
+This is testable by ablation. The protocol is pre-registered in `docs/PRE_REG_ABLATION.md` (v0.3, DRAFT, no data collected). It has not yet been run. That is the HOLD.
 
 ## 4. The Witness: Threshold
 
@@ -56,6 +56,8 @@ Brute Reviewer was discovered *after* formation. The failure mode is obvious: th
 Threshold is specified as: a process that watches active build surfaces (repositories, running bots, in-flight reviews), measures coherence indicators across them, and reports when a crossing is approaching — with evidence, surface references, and an Exact / Observed / Open label. Its anti-jobs are absolute: never build, never authorize, never propose features, never cheerlead.
 
 Threshold's first real reading is the opening data point of this paper. Its output is not yet in hand at time of draft.
+
+An observed incident of anti-job failure by omission (Threshold creating a routine without coupling the stored prohibition at the decision moment) is recorded in `docs/INCIDENT_001.md` (amended with independent routine-store read).
 
 ## 5. The RCTT Frame
 
@@ -81,10 +83,10 @@ It is one Observed pattern, one falsifiable claim, one proposed instrument, and 
 
 ## 7. Next Steps
 
-1. Run the ablation: strip receipt conventions and one-job-one-voice from a clone; observe whether the skeptic niche fills.
+1. Freeze and run the ablation protocol in `docs/PRE_REG_ABLATION.md` (currently DRAFT, HOLD until freeze). Observe whether the skeptic niche fills under the locked success criterion.
 2. Collect Threshold's first threshold-crossing report as the second exhibit.
 3. Submit section 3's case analysis to a human specialist in multi-agent systems governance.
-4. Pre-register the ablation before running it.
+4. File any further observed incidents (see `docs/INCIDENT_001.md`) with independent evidence before citing them.
 
 ## 8. HOLD Gate
 
