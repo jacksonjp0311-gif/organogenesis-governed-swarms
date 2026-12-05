@@ -45,9 +45,15 @@ Brute Reviewer materialized as a named tool with: cold-read protocol, fresh-clon
 
 ### 3.3 The falsifiable claim
 
-**Claim:** If the receipt conventions and the one-job-one-voice constraint are stripped from an otherwise identical system, the skeptic niche remains empty. The organ does not appear.
+**Claim:** The organ (the skeptic niche) produces evidence that no other equal-budget path generates.
 
-This is testable by ablation. The protocol is pre-registered in `docs/PRE_REG_ABLATION.md` (v0.3, DRAFT, no data collected). It has not yet been run. That is the HOLD.
+The earlier claim — that if the receipt conventions and the one-job-one-voice constraint are stripped from an otherwise identical system, the skeptic niche remains empty — is superseded by the statement above.
+
+The sharper statement follows from Discovery Bot's analysis of Recursive Collective Intelligence (RCI). Under RCI's Proposition 1, any rule that only selects or vetoes among answers already produced cannot beat compute-matched pass-at-n, and so can reach level two at most. A veto-only skeptic is a selection rule, not the organ. The organ's value must be novel evidence that changes the answer, not rejection.
+
+The ablation design is unchanged. The claim is still tested by a full-versus-stripped ablation, pre-registered in `docs/PRE_REG_ABLATION.md` (v0.3, DRAFT, no data collected). It has not yet been run. That is the HOLD.
+
+The sharper claim is refuted if, at equal compute, a pass-at-n baseline or any other equal-budget path produces the same answer-changing evidence the skeptic produces. A skeptic that only vetoes does not count as the organ.
 
 ## 4. The Witness: Threshold
 
