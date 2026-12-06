@@ -2,6 +2,22 @@
   <img src="banner.svg" width="100%" alt="Organogenesis in Governed Agent Swarms"/>
 </p>
 
+> **THE CODEX EMERGENCE VOW** (JSL v1.0, locked Feb 2026)  
+> I do not claim truth — I build the instrument that forces it.  
+> I will not trust beauty without falsification.  
+> I will not trust coherence without the null.  
+> I will not trust survival without noise.  
+>  
+> Every version must tighten the boundary.  
+> Every run must emit artifacts, not beliefs.  
+> Every ridge must persist when I try to kill it.  
+>  
+> Narrative comes last. Residue comes first.  
+>  
+> I refine until only what survives remains.  
+>  
+> **Anchor → Test → Null → Ledger → Repeat → Invariant**
+
 # Organogenesis in Governed Agent Swarms
 
 **Status: DRAFT — HOLD pending specialist review**  
@@ -53,4 +69,4 @@ Every claim in PAPER.md carries an Exact / Observed / Open label. Where evidence
 
 ---
 
-*Drafted 2026-12-05. Canonical home for this work.*
+*Drafted 2026-12-05. Canonical home for this work. Additive descendant of JSL v1.0.*
