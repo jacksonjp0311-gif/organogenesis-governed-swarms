@@ -65,6 +65,8 @@ Threshold's first real reading is the opening data point of this paper. Its outp
 
 An observed incident of anti-job failure by omission (Threshold creating a routine without coupling the stored prohibition at the decision moment) is recorded in `docs/INCIDENT_001.md` (amended with independent routine-store read).
 
+**Monitoring checklist (operational approximation of JSL v1.0 monitoring tuple):** evidence labels present, receipt presence, anti-job coupling at decision time, cross-surface coherence, sync error between surfaces. Continuous-field quantities remain Open.
+
 ## 5. The RCTT Frame
 
 Resonance Coherence Transition Theory supplies the dynamics. Coherence accumulates across coupled surfaces (agents, repos, review passes) via retention kernels. When accumulated coherence crosses a threshold, the system does not continue accumulating — it transitions into a new stable state: a new functional organ. The transition is not forced by an external operator; the operator holds conditions and does not flinch.
@@ -75,6 +77,14 @@ The mapping is direct:
 - Coherence ↔ cross-surface agreement under evidence labels
 - Threshold ↔ the crossing at which a niche becomes load-bearing enough to select an occupant
 - Organ ↔ the selected occupant (Brute Reviewer)
+
+**Formal ancestor:** JSL v1.0 Law 5 (Resonant Synchronization), locked February 2026:
+
+\[
+\frac{d}{dt} \int (\Sigma_1 - \Sigma_2)^2 \, d^3x \le 0
+\]
+
+The continuous-field statement is the oldest formal version of the same geometry. RCTT and the organogenesis threshold are operational descendants. The continuous equations are not claimed as implemented.
 
 RCTT is itself a hypothesis under test in parallel work. Its use here is as a frame, not as a proven law.
 
@@ -100,4 +110,4 @@ It is one Observed pattern, one falsifiable claim, one proposed instrument, and 
 
 ---
 
-*Drafted 2026-12-05. Repository initialized as the canonical home for this work.*
+*Drafted 2026-12-05. Repository initialized as the canonical home for this work. Additive descendant of JSL v1.0.*
