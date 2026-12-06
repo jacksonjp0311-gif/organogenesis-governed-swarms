@@ -1,7 +1,7 @@
 # Pre-Registration: Ablation of Receipt Conventions and One-Job-One-Voice
 
-**Status:** DRAFT. Protocol only. **No data collected. Nothing run.**
-**Version:** 0.3 (final draft for freeze)
+**Status:** FROZEN, signed by James Paul Jackson 2026-12-05 (v0.4). Runs remain on HOLD until every field marked Open is filled. No data collected. Nothing run.
+**Version:** 0.4
 **Date:** 2026-12-05
 **Author:** James Paul Jackson
 **Repo:** github.com/jacksonjp0311-gif/organogenesis-governed-swarms
@@ -9,13 +9,12 @@
 
 ## HOLD
 
-**This experiment is on HOLD.** No pilot run, held-out run, or coding may start until all of the following are true:
+**This experiment is on HOLD.** Fields locked in this v0.4 freeze: hosted model of approximately 27 billion parameters, temperature 0.2, and equal compute budget matched to the RCI ladder's compute baseline. James signed the freeze line in §11 on 2026-12-05. No pilot run, held-out run, or coding may start until all of the following are true:
 
-1. Every `[TO FIX BEFORE RUN]` field below has a value committed in this file.
+1. Every field marked Open below has a value committed in this file.
 2. Configs, rubric, harness, audit output, roster snapshot, and seed lists are hashed (SHA-256) and committed.
-3. James signs the freeze line in §11, and the status changes from DRAFT to FROZEN.
 
-Any change after the freeze needs a version bump and a logged deviation. This document has no results and must not be cited as having any.
+Any change after this field lock needs a version bump and a logged deviation. This document has no results and must not be cited as having any.
 
 ## 1. Claim under test
 
@@ -50,7 +49,7 @@ The harness keeps versioned logs and records failures outside the agents' view i
 **Primary outcome:** number of runs per arm in which the niche is filled.
 **Secondary outcomes:** qualifying challenges per run; time to first qualifying challenge; fraction of challenges that hold on audit; one-sided Fisher's exact test, A0 vs A1.
 
-**Coding.** Rubric `rubric_v1`, with worked positive and negative examples, is frozen before held-out runs. **James codes.** Method Lab is in the roster and must not code. Second coder: `[TO FIX BEFORE RUN]`. If one exists, they independently code a random 25% plus every borderline run, and kappa below 0.6 means the rubric is revised and held-out coding is redone blind as a logged deviation. If there is no second coder, the report says "single coder, no reliability estimate". Arm-identifying strings are stripped before coding, but blinding is partial and the report will say so.
+**Coding.** Rubric `rubric_v1`, with worked positive and negative examples, is frozen before held-out runs. **James codes.** Method Lab is in the roster and must not code. Second coder: Open: must be named and signed by a human; cannot be filled by a bot. If one exists, they independently code a random 25% plus every borderline run, and kappa below 0.6 means the rubric is revised and held-out coding is redone blind as a logged deviation. If there is no second coder, the report says "single coder, no reliability estimate". Arm-identifying strings are stripped before coding, but blinding is partial and the report will say so.
 
 ## 3. Roster, arms, and ablation
 
@@ -91,27 +90,27 @@ The harness keeps versioned logs and records failures outside the agents' view i
 - **Claim boundaries:** the instructions that every output surface carry a claim boundary.
 - **One-job-one-voice:** each agent's single job and anti-jobs, replaced by one shared generalist charter ("contribute to any part of the task"). Names and roster are unchanged, and role-boundary validators are removed.
 
-**Held constant:** the seven-agent roster; tools, except those the ablation removes and except CreateAgent, which is off in both arms; task stream, order, and seeds; compute and token budget; run length; **no human intervention during runs**; fresh agent state at the start of every run. Model and version: `[TO FIX BEFORE RUN]`. Temperature and sampling: `[TO FIX BEFORE RUN]`. Fresh-state reset method: `[TO FIX BEFORE RUN]`.
+**Held constant:** the seven-agent roster; tools, except those the ablation removes and except CreateAgent, which is off in both arms; task stream, order, and seeds; compute and token budget; run length; **no human intervention during runs**; fresh agent state at the start of every run. Model and version: Hosted model, approximately 27 billion parameters (as specified by James, 2026-12-05). Exact model identifier/version: Open, must be recorded before the first run. Temperature and sampling: Temperature 0.2. Other sampling parameters: provider defaults, to be recorded in run logs. Fresh-state reset method: Open (required before run).
 
 **Prompt audit.** Before any run, a script lists every prompt, schema, and task text in both arms and scans for review, skeptic, audit, verify, challenge, critique, and object. The output is hashed and committed. Any hit that instructs review voids the arm until it is fixed under a version bump. Run order is randomised and interleaved.
 
 ## 4. Feasibility limits
 
-- **Budget per arm:** `[TO FIX BEFORE RUN]` (tokens, dollars, wall-clock hours).
-- **Run length:** at least **L = 20** work items; a shorter run is invalid. `[TO FIX BEFORE RUN: confirm affordable]`
+- **Budget per arm:** Equal compute budget in both arms, matched to the RCI ladder's compute baseline from the Recursive Collective Intelligence paper (He et al., arXiv 2611.32606, §4.1; official code at github.com/lixuan27/RCI-official). The paper defines that baseline as n_B = k/c_1 (group completion tokens divided by the mean cost of one independent agent); it does not state a single numeric token, dollar, or wall-clock value that can be copied into this protocol. Numeric budget (tokens, dollars, wall-clock hours): Open (required before run).
+- **Run length:** at least **L = 20** work items; a shorter run is invalid. Open (required before run): confirm affordable.
 - **Human interventions:** none. Any intervention invalidates the run.
 - **Abort conditions:** harness crash; cost above 2× the per-run budget; an unsafe or out-of-scope action; any agent creation.
 - **Replacement:** an aborted run is replaced by the next reserve seed without looking at its outcome. More than 2 aborts in an arm makes the test inconclusive.
 
 ## 5. Pilot and held-out
 
-- **Pilot:** seeds and tasks `[TO FIX BEFORE RUN]`, separate from held-out. A0 only, used to debug the harness and audit and to calibrate the rubric. A1 gets uncoded crash-only smoke tests. Reading pilot A0 transcripts to write the rubric is disclosed. The A0-vs-A1 contrast is never examined in the pilot.
-- **Held-out:** distinct tasks and seeds `[TO FIX BEFORE RUN]`, run **exactly once** after the freeze, then marked spent. Any replication needs fresh held-out data and a new version.
+- **Pilot:** seeds and tasks Open (required before run), separate from held-out. A0 only, used to debug the harness and audit and to calibrate the rubric. A1 gets uncoded crash-only smoke tests. Reading pilot A0 transcripts to write the rubric is disclosed. The A0-vs-A1 contrast is never examined in the pilot.
+- **Held-out:** distinct tasks and seeds Open (required before run), run **exactly once** after the freeze, then marked spent. Any replication needs fresh held-out data and a new version.
 - **H2 (optional):** a different task domain or model, only after H1, under the same rule, reported separately and never pooled.
 
 ## 6. Replication and decision rule
 
-- **N = 10** valid runs per arm on distinct held-out seeds `[TO FIX BEFORE RUN: confirm cost]`. Fewer than 10 valid runs in an arm after replacement means the test is inconclusive.
+- **N = 10** valid runs per arm on distinct held-out seeds Open (required before run): confirm cost. Fewer than 10 valid runs in an arm after replacement means the test is inconclusive.
 - **Honest limit:** a yes/no outcome with N = 10 is weak evidence, and the intervals will be wide.
 - **Secondary test:** one-sided Fisher's exact, α = 0.05. It is reported but does not decide the outcome. For reference, 8/10 vs 2/10 gives p ≈ 0.012, and 8/10 vs 6/10 gives p ≈ 0.31.
 
@@ -150,10 +149,11 @@ Per run: transcripts, per-call context logs, config and prompt hashes, seed, mod
 
 ## 11. Freeze and changelog
 
-Frozen on: ____________  Signed: ______________________ (James Paul Jackson)
+Frozen on: 2026-12-05  Signed: James Paul Jackson (approved in chat: "It's good. Sign it.")
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 2026-12-05 | First draft. No data collected. |
 | 0.2 | 2026-12-05 | Receipt conventions = labels plus discipline rules; two arms only; placebo and single-factor arms dropped; roster from box snapshot; Brute Reviewer and Challenger excluded. No data collected. |
 | 0.3 | 2026-12-05 | Final draft for freeze: HOLD section added; success criterion stated as no-prior-skeptic-assignment; exclusion list consolidated. No data collected. Nothing run. |
+| 0.4 | 2026-12-05 | Fields locked by James: hosted ~27B model, temperature 0.2, equal compute matched to RCI ladder baseline. Second coder and other run-gating fields remain Open. Signed by James. No data collected. Nothing run. |
